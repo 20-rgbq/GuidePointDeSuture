@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas des sutures cutanées</title>
+<meta name="claude:search" content="Site d'étude des points de suture cutanés pour étudiants en médecine, avec un onglet par point. Chaque onglet montre une animation étape par étape en vue de dessus et en vue en coupe de la peau, puis l'utilité, les indications, les types de plaies et les erreurs à éviter. La page d'accueil couvre la tenue du porte-aiguille, les aiguilles, les fils, les pinces et le nœud instrumental. Style atlas chirurgical, bandeau bleu-vert de champ opératoire et fil violet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a1f);--ink:light-dark(#0e1f24,#e6f0f1);--mut:light-dark(#4a5d63,#9db3b8);--teal:#0d4f5c;--teal2:#0a3d47;--card:light-dark(#eef5f6,#11303a);--line:light-dark(#d2e1e4,#1f4652);--vio:light-dark(#5a2ac2,#b49bff);--warn:light-dark(#a3261c,#ff8f80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,5.5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.6vw,36px);font-weight:800}h3{font-size:20px;font-weight:600}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+button{font:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--vio);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--teal2);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:20px}
+.brand{font:800 18px Archivo,sans-serif;white-space:nowrap;padding:14px 0;text-decoration:none}
+.tabs{display:flex;gap:4px}
+.tabs a{display:block;padding:14px 14px;text-decoration:none;color:#cfe6ea;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap;min-height:44px}
+.tabs a[aria-current=page]{color:#fff;border-bottom-color:#b49bff}
+.tabs a:hover{color:#fff}
+@media(max-width:800px){.brand{display:none}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#accueil">Atlas des sutures</a>
+<nav class="tabs scroll" aria-label="Onglets">
+<a href="#accueil">Les bases</a>
+<a href="#simple">Point simple</a>
+<a href="#continu">Point continu</a>
+<a href="#dermique">Dermique inversé</a>
+<a href="#sous-cuticulaire">Sous-cuticulaire</a>
+<a href="#matelassier">Matelassier horizontal</a>
+</nav></div></header>
+
+<main>
+<section class="pg" id="v-accueil">
+<style>
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:center;padding-block:40px}
+.hero p{color:#d7ecef;max-width:58ch}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{display:flex;gap:8px;padding-block:14px;border-bottom:1px solid var(--line)}
+.toc a{padding:10px 14px;border-radius:999px;background:var(--card);text-decoration:none;font-weight:600;font-size:15px}
+@media(min-width:900px){.toc{position:sticky;top:52px;background:var(--bg);z-index:4}}
+.note{font-size:14px;color:var(--mut)}
+</style>
+<div class="hero"><div class="wrap">
+<div>
+<h1>Atlas des sutures cutanées</h1>
+<p>Les gestes de base, puis un onglet par point : animation en vue de dessus et en coupe, indications, plaies concernées et pièges classiques.</p>
+<p class="note" style="color:#a9cdd3">Support d'étude pour étudiants en médecine. Calibres et délais indicatifs : suivez les protocoles de votre établissement et l'enseignement supervisé.</p>
+</div>
+<svg viewBox="0 0 600 360" role="img" aria-label="Porte-aiguille tenant une aiguille courbe au-dessus d'une incision en cours de suture">
+<rect x="0" y="250" width="600" height="110" rx="18" fill="#f1c4a6"/>
+<path d="M110,300 C250,292 380,306 530,298" stroke="#8f2a2a" stroke-width="6" stroke-linecap="round" fill="none"/>
+<g stroke="#5a2ac2" stroke-width="4" stroke-linecap="round"><path d="M150,282 L152,318"/><path d="M200,280 L202,316"/><path d="M250,281 L252,317"/></g>
+<g fill="#3d1a8f"><circle cx="150" cy="284" r="5"/><circle cx="200" cy="282" r="5"/><circle cx="250" cy="283" r="5"/></g>
+<path d="M372,236 C340,290 300,262 262,296" stroke="#5a2ac2" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M372,236 A40,40 0 0 1 452,236" stroke="#dfe7eb" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#dfe7eb" stroke-width="9" stroke-linecap="round">
+<circle cx="88" cy="132" r="26"/><circle cx="132" cy="70" r="26"/>
+<path d="M110,145 L330,184"/><path d="M152,88 L330,174"/>
+</g>
+<path d="M326,170 L410,192 L406,204 L326,190 Z" fill="#dfe7eb"/>
+<rect x="318" y="168" width="22" height="24" rx="4" fill="#b9c7ce"/>
+<g stroke="#b9c7ce" stroke-width="3"><path d="M168,110 l8,10 M178,112 l8,10 M188,115 l8,10"/></g>
+<text x="420" y="168" fill="#fff" font-size="15" font-family="Source Sans 3,sans-serif">Prise entre 1/2 et 2/3 depuis la pointe</text>
+<text x="92" y="236" fill="#d7ecef" font-size="15" font-family="Source Sans 3,sans-serif">Porte-aiguille de Mayo-Hegar</text>
+</svg>
+</div></div>
+
+<div class="wrap">
+<nav class="toc scroll" aria-label="Sections">
+<a href="#accueil" data-go="s-points">Les 5 points</a>
+<a href="#accueil" data-go="s-tenue">Porte-aiguille</a>
+<a href="#accueil" data-go="s-aig">Aiguilles</a>
+<a href="#accueil" data-go="s-fils">Fils et calibres</a>
+<a href="#accueil" data-go="s-pinces">Pinces</a>
+<a href="#accueil" data-go="s-noeud">Nœud instrumental</a>
+<a href="#accueil" data-go="s-regles">Règles d'or</a>
+</nav>
+</div>
+
+<style>
+.sec{padding-block:44px;border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.cards a{display:block;background:var(--card);border-radius:14px;padding:12px;text-decoration:none}
+.cards a:hover{outline:2px solid var(--vio)}
+.cards svg{width:100%;height:auto;display:block;border-radius:10px}
+.cards b{display:block;font:600 18px Archivo,sans-serif;margin-top:10px}
+.cards span{font-size:15px;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+.box{background:var(--card);border-radius:14px;padding:20px}
+.box ol,.box ul{margin:.4em 0 0;padding-left:1.25em}.box li{margin:.3em 0}
+.fig{width:100%;height:auto;display:block}
+</style>
+<section class="sec wrap" id="s-points">
+<h2>Choisir un point</h2>
+<p>Chaque fiche montre le geste en deux vues synchronisées : la surface de la peau et une coupe à travers l'épiderme, le derme et l'hypoderme.</p>
+<div class="cards" id="cards"></div>
+</section>
+
+<section class="sec wrap" id="s-tenue">
+<h2>Tenir et charger le porte-aiguille</h2>
+<div class="two">
+<div class="box">
+<h3>Prise digitale (anneaux)</h3>
+<div class="grip" data-g="d"></div>
+<ul>
+<li>Pouce et annulaire dans les anneaux, juste au niveau de la première phalange : ne pas enfoncer les doigts jusqu'aux articulations.</li>
+<li>Index allongé sur la tige, près de l'articulation, pour stabiliser et diriger la pointe.</li>
+<li>Le médius soutient l'anneau inférieur.</li>
+<li>Prise la plus précise : visage, plaies fines, fils 5-0 et 6-0.</li>
+</ul>
+<h3 style="margin-top:18px">Prise palmaire (thénar)</h3>
+<div class="grip" data-g="p"></div>
+<ul>
+<li>Anneaux dans la paume, sans y passer les doigts ; index sur la tige.</li>
+<li>Rotation plus ample et plus rapide, mais ouvrir le cran demande un mouvement du pouce plus délicat.</li>
+<li>Utile pour la peau épaisse (dos, cuir chevelu) et les points répétés.</li>
+</ul>
+</div>
+<div class="box">
+<h3>Charger l'aiguille</h3>
+<svg class="fig" viewBox="0 0 360 180" role="img" aria-label="Aiguille courbe saisie par les mors entre la moitié et les deux tiers depuis la pointe">
+<path d="M78.4,117.9 C60,150 30,140 10,172" stroke="#7c57e0" stroke-width="3" fill="none"/>
+<path d="M78.4,117.9 A110,110 0 0 1 281.6,117.9" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M137.9,58.4 A110,110 0 0 1 180,50" stroke="#7c57e0" stroke-width="12" fill="none" opacity=".35"/>
+<rect x="150" y="38" width="16" height="110" rx="4" fill="#8fa1aa"/>
+<circle cx="78.4" cy="117.9" r="5" fill="currentColor"/>
+<text x="292" y="112" font-size="14" fill="currentColor">Pointe</text>
+<text x="20" y="100" font-size="14" fill="currentColor">Sertissage</text>
+<text x="188" y="30" font-size="14" fill="currentColor">Zone de prise</text>
+</svg>
+<ol>
+<li>Saisir l'aiguille avec l'extrémité des mors, entre la moitié et les deux tiers de sa longueur depuis la pointe.</li>
+<li>Aiguille perpendiculaire aux mors, pointe orientée vers le haut et vers soi pour un geste de la main droite de gauche à droite (ou à l'opposé selon la plaie).</li>
+<li>Fermer d'un ou deux crans seulement : trop serrer aplatit et fragilise l'aiguille.</li>
+<li>Ne jamais saisir au sertissage (risque de casse) ni près de la pointe (émoussement).</li>
+<li>Recharger avec la pince, jamais avec les doigts.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="sec wrap" id="s-aig">
+<h2>Les aiguilles</h2>
+<style>
+.curv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}
+.curv div{background:var(--card);border-radius:14px;padding:14px;text-align:center}
+.curv svg{width:100%;max-width:140px;height:auto}
+.curv b{display:block;font:600 22px Archivo,sans-serif}
+.curv span{font-size:15px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:var(--card)}
+</style>
+<p>Une aiguille se décrit par sa courbure (fraction de cercle), sa longueur de corde en millimètres et sa pointe. En suture cutanée, la référence est l'aiguille 3/8 de cercle à pointe tranchante inversée.</p>
+<div class="curv" id="curv"></div>
+<div class="two">
+<div class="box">
+<h3>Les pointes</h3>
+<div class="pts" id="pts"></div>
+</div>
+<div class="box">
+<h3>Repères de longueur</h3>
+<table>
+<thead><tr><th>Exemple</th><th>Aiguille</th><th>Usage type</th></tr></thead>
+<tbody>
+<tr><td>P-3</td><td>3/8, 13 mm, tranchante inversée</td><td>Visage, 5-0 / 6-0</td></tr>
+<tr><td>PS-2 / FS-2</td><td>3/8, 19 mm, tranchante inversée</td><td>Peau générale, 4-0</td></tr>
+<tr><td>FS-1</td><td>3/8, 24 mm, tranchante inversée</td><td>Peau épaisse, dos, 3-0</td></tr>
+<tr><td>SH</td><td>1/2, 26 mm, ronde</td><td>Plans profonds</td></tr>
+</tbody></table>
+<p class="note">Codes Ethicon donnés comme exemples ; chaque fabricant a ses propres codes, vérifiez l'emballage.</p>
+</div>
+</div>
+</section>
+
+<section class="sec wrap" id="s-fils">
+<h2>Fils et calibres</h2>
+<p>Calibre USP : plus il y a de zéros, plus le fil est fin (6-0 est plus fin que 3-0). Choisir le fil le plus fin qui tient la tension de la plaie.</p>
+<div class="two">
+<div class="box">
+<h3>Calibre et épaisseur réelle</h3>
+<div id="cal"></div>
+<p class="note">Diamètres USP des fils synthétiques, tous agrandis à la même échelle.</p>
+</div>
+<div class="box">
+<h3>Ablation par région (adulte, indicatif)</h3>
+<div id="abl"></div>
+<p class="note">Plans profonds : résorbable 3-0 à 5-0, pas d'ablation.</p>
+</div>
+</div>
+<div class="box" style="margin-top:24px">
+<h3>Fils courants</h3>
+<table class="stack">
+<thead><tr><th>Fil</th><th>Type</th><th>Usage</th></tr></thead>
+<tbody>
+<tr><td>Nylon (Ethilon)</td><td>Non résorbable, monofilament</td><td>Peau. Peu réactif, a de la mémoire : faire plus de jets.</td></tr>
+<tr><td>Polypropylène (Prolene)</td><td>Non résorbable, monofilament</td><td>Très lisse : surjet intradermique retirable, vasculaire.</td></tr>
+<tr><td>Soie</td><td>Non résorbable, tressé</td><td>Très maniable mais réaction tissulaire forte ; rare en peau.</td></tr>
+<tr><td>Polyglactine 910 (Vicryl)</td><td>Résorbable, tressé</td><td>Points profonds. Résorbé en environ 56 à 70 jours.</td></tr>
+<tr><td>Vicryl Rapide</td><td>Résorbable rapide, tressé</td><td>Peau de l'enfant, muqueuses. Perd sa résistance en 10 à 14 jours.</td></tr>
+<tr><td>Poliglécaprone 25 (Monocryl)</td><td>Résorbable, monofilament</td><td>Sous-cuticulaire, dermique. Résorbé en environ 91 à 119 jours.</td></tr>
+<tr><td>Polydioxanone (PDS)</td><td>Résorbable lent, monofilament</td><td>Aponévroses, tension prolongée.</td></tr>
+</tbody></table>
+</div>
+</section>
+
+<section class="sec wrap" id="s-pinces">
+<h2>Pinces et porte-aiguilles</h2>
+<style>
+.inst{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.inst .box svg{width:100%;height:56px;display:block;color:var(--ink);margin-bottom:8px}
+</style>
+<p>La pince se tient comme un crayon dans la main non dominante. Elle sert à éverser la berge et à présenter le tissu, pas à l'écraser : saisir le derme ou l'hypoderme plutôt que l'épiderme.</p>
+<div class="inst" id="inst"></div>
+</section>
+
+<section class="sec wrap" id="s-noeud">
+<h2>Le nœud instrumental</h2>
+<p>Le brin long (côté aiguille) est tenu par la main non dominante ; le porte-aiguille fait les tours et va chercher le brin court. Lancez l'animation ou cliquez sur une étape.</p>
+<style>.kfig{margin:0;background:var(--card);border-radius:14px;padding:10px}.kfig svg{width:100%;height:auto;display:block;border-radius:10px}</style>
+<div class="anim" style="padding-top:8px">
+<div><figure class="kfig"><svg id="kv" viewBox="0 0 600 320" role="img" aria-label="Animation du nœud instrumental avec le porte-aiguille">
+<rect x="0" y="0" width="600" height="320" rx="10" fill="#e7f1f3"/>
+<rect x="0" y="200" width="600" height="120" fill="#f1c4a6"/>
+<path d="M300,208 C297,240 303,275 300,312" stroke="#8f2a2a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M258,255 L342,255" style="fill:none;stroke:#5a2ac2;stroke-width:2.4;stroke-dasharray:5 5;opacity:.75"/>
+<circle cx="258" cy="255" r="3" fill="#5b2620"/><circle cx="342" cy="255" r="3" fill="#5b2620"/>
+<text x="12" y="222" font-size="13" fill="#3b1d14" font-family="Source Sans 3,sans-serif">Peau</text>
+</svg></figure>
+<div class="ctl" id="kctl"><button class="prev">Précédent</button><button class="play">Lecture</button><button class="next">Suivant</button><button class="reset">Recommencer</button><span class="cnt"></span></div></div>
+<ol class="steps" id="ksteps"></ol>
+</div>
+<div class="two">
+<div class="box">
+<h3>Ce qui fait un bon nœud</h3>
+<ul>
+<li>Jets alternés et posés à plat : sinon le nœud devient un nœud de vache qui glisse.</li>
+<li>Tension dans l'axe du point, mains au même niveau.</li>
+<li>Rapprocher sans étrangler : un œdème apparaît dans les 24 à 48 heures, le point se resserre de lui-même.</li>
+<li>Nœud jamais posé sur la ligne d'incision.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="sec wrap" id="s-regles">
+<h2>Règles d'or</h2>
+<p>Trois erreurs de technique qui se voient sur la cicatrice : à gauche le bon geste, à droite le piège.</p>
+<div class="rules" id="rules"></div>
+<div class="box" style="margin-top:20px"><ul>
+<li>Suivre la courbure de l'aiguille par pronation et supination du poignet, sans forcer en ligne droite.</li>
+<li>Pas d'espace mort : fermer en profondeur avant la surface sur une plaie profonde.</li>
+<li>Laver et explorer la plaie avant de suturer ; vérifier le statut vaccinal antitétanique et le délai depuis la blessure.</li>
+<li>Pour une longue plaie, commencer par le milieu puis diviser en moitiés pour éviter un excédent de peau à une extrémité.</li>
+</ul></div>
+</section>
+</section>
+
+<style>
+.grip svg{width:100%;height:auto;display:block;margin:4px 0 8px;color:var(--ink)}
+.pts{display:grid;gap:12px;margin-top:6px}
+.pts div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.pts svg{width:64px;height:64px;background:var(--bg);border-radius:12px;color:var(--ink)}
+.pts p{margin:0;font-size:16px}
+.cal{display:grid;grid-template-columns:44px minmax(0,1fr) 118px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.cal b{font:700 18px Archivo,sans-serif}.cal i{display:block;background:var(--vio);border-radius:9px}.cal span{font-size:14px;color:var(--mut);text-align:right}
+.abl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 12px;align-items:center}
+.abl .n{font-size:15px;line-height:1.25;padding:6px 0}.abl .n small{display:block;color:var(--mut);font-size:13px}
+.abl .tr{position:relative;height:26px;background:var(--bg);border-radius:6px}
+.abl .tr i{position:absolute;top:3px;bottom:3px;background:var(--teal);border-radius:5px;color:#fff;font:600 13px/20px "Source Sans 3",sans-serif;font-style:normal;padding:0 6px;white-space:nowrap;min-width:46px}
+.abl .ax{grid-column:2;display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:14px}
+.rules .box h3{margin-bottom:10px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair figure{margin:0}.pair svg{width:100%;height:auto;display:block;border-radius:10px;background:#e7f1f3}
+.pair figcaption{font-size:14px;font-weight:700;margin-top:4px}.pair .ok{color:var(--teal)}.pair .ko{color:var(--warn)}
+:root[data-theme=dark] .pair .ok{color:#7fd0dc}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pair .ok{color:#7fd0dc}}
+.sumr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:22px;align-items:start}
+@media(max-width:800px){.sumr{grid-template-columns:minmax(0,1fr)}}
+.sumr .specs{margin:0;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.prof .m{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 0}
+.prof .m span{font-size:16px}.prof .m i{display:flex;gap:4px}
+.prof .m i b{width:26px;height:10px;border-radius:5px;background:var(--line)}.prof .m i b.f{background:var(--vio)}
+.info h3{display:flex;align-items:center;gap:8px}.info h3 svg{flex:none;width:26px;height:26px}
+</style>
+<div id="pages"></div>
+</main>
+
+<style>
+.band{background:var(--teal);color:#fff;padding-block:30px 26px}
+.band .aka{color:#a9cdd3;margin:0 0 6px;font-size:16px}
+.band .lead{color:#e3f2f4;margin:0;max-width:70ch}
+.anim{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px;padding-block:28px;align-items:start}
+@media(max-width:900px){.anim{grid-template-columns:minmax(0,1fr)}}
+.v3{position:relative;aspect-ratio:16/10;background:light-dark(#e2edf0,#0f252c);border-radius:14px;overflow:hidden;touch-action:none}
+.v3 canvas{display:block;width:100%!important;height:100%!important;cursor:grab}
+.v3 .hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--mut);pointer-events:none}
+.v3 .fail{padding:24px;margin:0}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:10px 0 0!important}
+.leg i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:-8px}
+.c2{margin-top:8px!important}.c2 label{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.c2 select{font:inherit;font-size:16px;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.c2 input[type=range]{width:120px;accent-color:var(--vio)}
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:540px){.views{grid-template-columns:minmax(0,1fr)}}
+.views figure{margin:0;background:var(--card);border-radius:14px;padding:10px}
+.views figcaption{font-weight:700;font-size:15px;margin:0 0 6px 4px}
+.views svg{width:100%;height:auto;display:block;border-radius:10px}
+.leg{grid-column:1/-1;font-size:14px;color:var(--mut);margin:0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.ctl button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600}
+.ctl .play{background:var(--vio);color:var(--bg);border-color:var(--vio)}
+.ctl .cnt{font-size:15px;color:var(--mut);margin-left:4px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s}
+.steps button{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;width:100%;text-align:left;background:none;border:0;border-left:3px solid var(--line);padding:10px 8px 10px 12px;color:var(--mut);font-size:16px;line-height:1.45}
+.steps button::before{content:counter(s);font:700 15px Archivo,sans-serif;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--card);color:var(--ink)}
+.steps .done{color:var(--ink)}
+.steps .on{color:var(--ink);border-left-color:var(--vio);background:var(--card);font-weight:600}
+.steps .on::before{background:var(--vio);color:var(--bg)}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:22px}
+.specs div{border-top:3px solid var(--vio);padding-top:8px}
+.specs b{display:block;font-size:14px;color:var(--mut);font-weight:700}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;padding-bottom:48px}
+.info .box h3{margin-bottom:6px}
+.info .err{background:light-dark(#fdeeec,#3a1d1b)}
+.info .err h3{color:var(--warn)}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const el=(t,a={})=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+
+const LOOP='M150,60 C150,140 180,168 200,168 C220,168 250,140 250,60';
+const LH='M150,60 C150,140 180,168 200,168';
+const RH='M200,168 C220,168 250,140 250,60';
+const OVER='M150,60 Q200,46 250,60';
+const LOOPR='M250,60 C250,140 220,168 200,168 C180,168 150,140 150,60';
+const st=y=>[{p:[165,y]},{u:`M165,${y} L235,${y}`},{o:`M165,${y} L235,${y}`},{k:[175,y-4]}];
+const bd=y=>[{u:`M178,${y} L222,${y}`},{b:[200,y]}];
+const mat=(a,c)=>[{u:`M165,${a} L235,${a}`},{o:`M235,${a} L235,${c}`},{u:`M235,${c} L165,${c}`},{o:`M165,${a} Q154,${(a+c)/2} 165,${c}`},{k:[158,(a+c)/2]}];
+const SL='M196,96 C176,93 160,93 140,96', SR='M204,96 C224,93 240,93 260,96';
+
+const SUT=[
+{id:'simple',name:'Point simple',aka:'point séparé simple, simple interrupted',short:'Le point de base, indépendant et ajustable.',
+lead:'Chaque point est noué séparément : on règle la tension berge par berge, et la perte d\'un point ne compromet pas les autres.',
+steps:[
+{t:'Éverser la berge gauche avec la pince à griffes. Entrer à 90° à 3–5 mm de la berge et plonger : le trajet s\'élargit en profondeur (forme de bouteille).',top:[{p:[165,70]}],sec:[{s:LH}]},
+{t:'Traverser sous la plaie et ressortir sur la berge droite à la même profondeur et à la même distance du bord.',top:[{u:'M165,70 L235,70'},{p:[235,70]}],sec:[{s:RH}]},
+{t:'Nœud instrumental (jet double puis jets simples alternés), posé sur le côté. Rapprocher sans blanchir la peau.',top:[{o:'M165,70 L235,70'},{k:[175,66]}],sec:[{s:OVER},{k:[168,55]}]},
+{t:'Répéter : écart entre les points à peu près égal à la distance à la berge. Sur une longue plaie, commencer au milieu.',top:[...st(115),...st(160),...st(205)],sec:[]}],
+specs:[['Fil','Non résorbable monofilament (nylon), 6-0 visage à 3-0 dos'],['Distance à la berge','2–3 mm au visage, 4–5 mm ailleurs'],['Espacement','À peu près égal à la distance à la berge'],['Ablation','Selon la région, voir Les bases']],
+util:['Ajustement précis de chaque segment de plaie, idéal pour aligner une berge irrégulière.','Si un point lâche ou doit être retiré, les autres tiennent.','Bonne éversion quand le trajet est plus large en profondeur qu\'en surface.'],
+ind:['La plupart des lacérations cutanées simples aux urgences.','Plaies à risque d\'infection : on peut retirer un ou deux points pour drainer.','Tension faible à modérée.'],
+plaies:['Lacérations linéaires ou irrégulières, en étoile, à lambeau.','Plaies traumatiques légèrement contaminées après lavage.','Visage, membres, tronc, cuir chevelu.'],
+err:['Entrer en oblique : la berge s\'inverse et la cicatrice se creuse.','Prises asymétriques : décalage en marche d\'escalier.','Trop serrer : ischémie et marques en rail de train.','Nœud sur la ligne d\'incision.','Prise trop superficielle : espace mort et hématome en dessous.']},
+
+{id:'continu',name:'Point continu',aka:'surjet simple, simple running suture',short:'Rapide, tension répartie, un seul fil.',
+lead:'Un seul fil avance le long de la plaie : diagonal en surface, perpendiculaire en profondeur. Seulement deux nœuds, aux extrémités.',
+steps:[
+{t:'Faire un point simple à une extrémité et le nouer. Couper seulement le brin court.',top:[{u:'M165,50 L235,50'},{o:'M165,50 L235,50'},{k:[175,46]}],sec:[{s:LOOP},{s:OVER},{k:[168,55]}]},
+{t:'Avancer en diagonale au-dessus de la plaie, réentrer à 90° sur la berge gauche et traverser perpendiculairement.',top:[{o:'M235,50 L165,90'},{p:[165,90]},{u:'M165,90 L235,90'}],sec:[{s:LOOP}]},
+{t:'Répéter à intervalles réguliers. L\'aide suit le fil et maintient une tension douce et constante.',top:[{o:'M235,90 L165,130'},{u:'M165,130 L235,130'},{o:'M235,130 L165,170'},{u:'M165,170 L235,170'}],sec:[{s:LOOP}]},
+{t:'Dernier passage : laisser une boucle côté sortie, puis nouer le brin libre sur cette boucle.',top:[{o:'M235,170 L165,210'},{u:'M165,210 L235,210'},{k:[242,210]}],sec:[{s:LOOP},{s:OVER}]}],
+specs:[['Fil','Nylon ou polypropylène, 4-0 à 5-0'],['Espacement','Régulier, 4–5 mm'],['Nœuds','Deux, un à chaque extrémité'],['Ablation','Selon la région, voir Les bases']],
+util:['Fermeture rapide des longues plaies.','Tension répartie uniformément sur toute la longueur.','Effet hémostatique, peu de nœuds donc peu de corps étranger.'],
+ind:['Plaies longues, rectilignes, propres et à faible tension.','Cuir chevelu, où l\'hémostase compte.','Fixation de greffes ou de lambeaux cutanés.'],
+plaies:['Incisions chirurgicales propres.','Longues lacérations nettes à berges régulières.','Plaies du cuir chevelu qui saignent.'],
+err:['L\'utiliser sur une plaie contaminée : impossible de retirer un seul point pour drainer.','Si le fil casse, toute la ligne s\'ouvre.','Tension excessive : la plaie fronce comme une bourse et les berges souffrent.','Tension irrégulière ou relâchée par l\'aide.','Avancer aussi sous la peau : le passage profond doit rester perpendiculaire.']},
+
+{id:'dermique',name:'Point dermique inversé',aka:'point enfoui, buried dermal suture',short:'Nœud au fond, aucun fil en surface.',
+lead:'Point placé entièrement dans le derme, nœud enfoui en profondeur. Il rapproche le derme, ferme l\'espace mort et retire la tension de la surface.',
+steps:[
+{t:'Écarter la berge gauche. Entrer au fond de la plaie (jonction derme–hypoderme) et remonter : sortie dans le derme superficiel, juste sous l\'épiderme.',top:[{u:'M200,100 L178,100'}],sec:[{s:'M197,136 C150,142 138,90 197,84'}]},
+{t:'Berge droite : entrer dans le derme superficiel à la même hauteur et redescendre vers la profondeur, en miroir.',top:[{u:'M200,100 L222,100'}],sec:[{s:'M197,84 L203,84'},{s:'M203,84 C262,90 250,142 203,136'}]},
+{t:'Les deux brins sortent en profondeur, du même côté de l\'anse. Nouer en tirant parallèlement à la plaie : le nœud reste au fond.',top:[{b:[200,100]}],sec:[{s:'M197,136 L203,136'},{k:[200,140]}]},
+{t:'Couper au ras du nœud. Répéter, puis fermer la surface (sous-cuticulaire ou points simples).',top:[...bd(150),...bd(200),...bd(55)],sec:[]}],
+specs:[['Fil','Résorbable : Monocryl ou Vicryl, 3-0 à 5-0'],['Plan','Derme, jonction derme–hypoderme'],['Nœud','Enfoui, en profondeur'],['Ablation','Aucune']],
+util:['Diminue la tension sur la fermeture de surface : cicatrice plus fine et moins large.','Ferme l\'espace mort, limite hématome et sérome.','Nœud au fond : il ne remonte pas vers la surface et ne s\'extériorise pas.'],
+ind:['Plaies profondes ou sous tension, fermées en deux plans.','Avant un surjet sous-cuticulaire ou des points simples.','Zones esthétiques où l\'on veut retirer tôt les points superficiels.'],
+plaies:['Lacérations profondes dépassant le derme.','Excisions cutanées en fuseau, incisions chirurgicales.','Tronc et membres sous tension.'],
+err:['Nœud tourné vers la surface : granulome ou fil qui sort.','Fil non résorbable.','Prendre la graisse au lieu du derme : le point ne tient rien.','Hauteurs différentes des deux côtés : berges décalées.','Trop de points ou fil trop gros : réaction inflammatoire. À éviter en plaie contaminée.']},
+
+{id:'sous-cuticulaire',name:'Point sous-cuticulaire',aka:'surjet intradermique, running subcuticular suture',short:'Le plus esthétique : pas de marques de points.',
+lead:'Un surjet qui chemine horizontalement dans le derme superficiel, en alternant les berges. Le fil ne traverse la peau qu\'aux deux extrémités.',
+steps:[
+{t:'Ancrage : entrer dans la peau à environ 1 cm au-delà de l\'apex, dans l\'axe de la plaie, et ressortir dans le derme à l\'apex.',top:[{p:[200,10]},{u:'M200,10 L200,32'}],sec:[]},
+{t:'Prendre une bouchée horizontale de 3 à 6 mm dans le derme superficiel de la berge gauche, parallèle à la surface.',top:[{u:'M198,34 Q180,50 198,66'}],sec:[{s:SL}]},
+{t:'Berge droite : entrer exactement en face du point de sortie, ou un peu en arrière, à la même profondeur.',top:[{u:'M198,66 L202,66'},{u:'M202,66 Q220,82 202,98'}],sec:[{s:SR}]},
+{t:'Alterner gauche–droite jusqu\'à l\'autre extrémité, sans jamais avancer le point d\'entrée.',top:[{u:'M202,98 L198,98'},{u:'M198,98 Q180,114 198,130'},{u:'M198,130 L202,130'},{u:'M202,130 Q220,146 202,162'},{u:'M202,162 L198,162'},{u:'M198,162 Q180,178 198,194'},{u:'M198,194 L202,194'},{u:'M202,194 Q220,210 202,226'}],sec:[{s:SL},{s:SR}]},
+{t:'Sortir à environ 1 cm au-delà de l\'autre apex. Tendre doucement pour rapprocher, puis ancrer (nœud enfoui, nœud externe ou bandelettes).',top:[{u:'M202,226 Q201,232 200,236 L200,250'},{p:[200,250]},{o:'M200,250 L214,256'},{o:'M200,10 L186,4'}],sec:[]}],
+specs:[['Fil','Monocryl 4-0 / 5-0 (résorbable) ou Prolene retiré'],['Bouchées','3–6 mm, toutes à la même profondeur'],['Prérequis','Plaie sans tension, souvent après points dermiques'],['Ablation','Aucune si résorbable ; extrémités coupées à la peau']],
+util:['Meilleur résultat esthétique : pas de marques transversales.','Pas d\'ablation avec un fil résorbable, apprécié chez l\'enfant.','Confortable, compatible avec une douche précoce sous pansement.'],
+ind:['Incisions chirurgicales linéaires et propres.','Plaies à faible tension, ou après réduction de la tension par des points dermiques.','Zones visibles : visage, cou, décolleté.'],
+plaies:['Incisions nettes (thyroïdectomie, césarienne, excision de lésion).','Lacérations propres et rectilignes.','À éviter sur plaie irrégulière, contaminée ou sous forte tension.'],
+err:['Profondeur variable : bosses et creux le long de la cicatrice.','Sortir par l\'épiderme au milieu de la plaie.','Avancer le point d\'entrée par rapport à la sortie précédente : la peau fronce.','L\'utiliser seul sur une plaie sous tension.','Bouchées trop grandes ou trop profondes dans la graisse.']},
+
+{id:'matelassier',name:'Point matelassier horizontal',aka:'point en U, horizontal mattress suture',short:'Forte éversion et tension répartie.',
+lead:'Deux passages parallèles reliés en surface d\'un même côté : le point dessine un U. Il éverse fortement les berges et répartit la tension sur une large bande.',
+steps:[
+{t:'Entrer à 90° sur la berge gauche (A), traverser en profondeur et ressortir sur la berge droite (B), comme un point simple.',top:[{p:[165,80]},{u:'M165,80 L235,80'},{p:[235,80]}],sec:[{s:LOOP}]},
+{t:'Réentrer du même côté (C), 5 à 8 mm plus loin, parallèlement à la plaie et à la même distance de la berge.',top:[{o:'M235,80 L235,112'},{p:[235,112]}],sec:[]},
+{t:'Retraverser vers la gauche à la même profondeur et ressortir en D, en face de C.',top:[{u:'M235,112 L165,112'},{p:[165,112]}],sec:[{s:LOOPR}]},
+{t:'Nouer A et D sur la berge gauche. Serrer juste assez : les berges s\'éversent, elles ne doivent pas blanchir.',top:[{o:'M165,80 Q154,96 165,112'},{k:[158,96]}],sec:[{k:[150,57]}]},
+{t:'Répéter en laissant un espace entre les points.',top:[...mat(150,182),...mat(205,228)],sec:[]}],
+specs:[['Fil','Nylon 3-0 à 4-0'],['Largeur du U','5–8 mm le long de la plaie'],['Tension','Modérée : risque ischémique'],['Ablation','Comme le point simple, sans tarder']],
+util:['Éversion marquée des berges, utile quand elles ont tendance à s\'inverser.','Répartit la tension sur une plus grande surface que le point simple.','Hémostatique et couvre plus de longueur par point.'],
+ind:['Plaies sous tension.','Peau épaisse (paume, plante) ou peau fragile du sujet âgé.','Fermeture rapide ou temporaire, plaies qui saignent.'],
+plaies:['Lacérations sous tension des membres.','Plaies palmaires et plantaires.','Plaies où les berges s\'enroulent vers l\'intérieur.'],
+err:['Trop serrer : nécrose des berges, surtout en zone mal vascularisée.','Deux passages à des profondeurs différentes.','Points C et D non en face : le U se tord.','Nœud sur la plaie.','Laisser trop longtemps : marques visibles, à éviter au visage.']}
+];
+
+/* ---------- drawing ---------- */
+const topBg=svg=>{svg.append(el('rect',{x:0,y:0,width:400,height:260,rx:12,fill:'#f1c4a6'}),
+ el('path',{d:'M200,30 C197,90 203,160 200,230',stroke:'#8f2a2a','stroke-width':5,'stroke-linecap':'round',fill:'none'}),
+ el('path',{d:'M200,30 C197,90 203,160 200,230',stroke:'#d77a68','stroke-width':1.4,fill:'none'}))};
+const LAY=[[60,14,'#d78d72','Épiderme',71],[74,66,'#f0c0a4','Derme',112],[140,80,'#f3da98','Hypoderme',186],[220,20,'#c98585','Fascia',235]];
+const secBg=svg=>{svg.append(el('rect',{x:0,y:0,width:400,height:240,rx:12,fill:'#e7f1f3'}));
+ LAY.forEach(([y,h,f])=>svg.append(el('rect',{x:0,y,width:400,height:h,fill:f})));
+ svg.append(el('polygon',{points:'191,60 209,60 202,176 198,176',fill:'#7a2323'}));
+ LAY.forEach(([,,,n,ty])=>{const t=el('text',{x:8,y:ty,'font-size':12,'font-weight':600,fill:'#3b1d14','font-family':'Source Sans 3,sans-serif'});t.textContent=n;svg.append(t)});
+ const t=el('text',{x:392,y:40,'font-size':12,fill:'#3b4a50','text-anchor':'end','font-family':'Source Sans 3,sans-serif'});t.textContent='Surface';svg.append(t)};
+const TH='fill:none;stroke:#5a2ac2;stroke-linecap:round;stroke-linejoin:round;';
+const sty={u:TH+'stroke-width:3;stroke-dasharray:6 5;opacity:.8',o:TH+'stroke-width:4',s:TH+'stroke-width:3.4'};
+const shape=s=>{
+ if(s.u)return el('path',{d:s.u,style:sty.u});if(s.o)return el('path',{d:s.o,style:sty.o});if(s.s)return el('path',{d:s.s,style:sty.s});
+ if(s.k)return el('circle',{cx:s.k[0],cy:s.k[1],r:4.6,fill:'#3d1a8f'});
+ if(s.b)return el('circle',{cx:s.b[0],cy:s.b[1],r:5,fill:'none',stroke:'#3d1a8f','stroke-width':2,'stroke-dasharray':'3 2'});
+ return el('circle',{cx:s.p[0],cy:s.p[1],r:2.6,fill:'#5b2620'})};
+const needle=()=>{const g=el('g');
+ const h=el('g',{transform:'translate(10.3 -6.8) rotate(-112) scale(.62)'});
+ h.innerHTML='<path d="M52,-5 L150,-17 M52,5 L150,17" stroke="#2b343a" stroke-width="9" stroke-linecap="round"/><path d="M52,-5 L150,-17 M52,5 L150,17" stroke="#9fb0b9" stroke-width="5" stroke-linecap="round"/><circle cx="164" cy="-24" r="14" fill="none" stroke="#2b343a" stroke-width="8"/><circle cx="164" cy="24" r="14" fill="none" stroke="#2b343a" stroke-width="8"/><circle cx="164" cy="-24" r="14" fill="none" stroke="#9fb0b9" stroke-width="4"/><circle cx="164" cy="24" r="14" fill="none" stroke="#9fb0b9" stroke-width="4"/><path d="M-6,-3 L42,-7 L42,7 L-6,3Z" fill="#9fb0b9" stroke="#2b343a" stroke-width="2.5" stroke-linejoin="round"/><rect x="38" y="-9" width="16" height="18" rx="3" fill="#7d8f99" stroke="#2b343a" stroke-width="2"/>';
+ const nd='M0,0 A31,31 0 0 1 43.9,0';
+ g.append(el('path',{d:nd,fill:'none',stroke:'#1d252b','stroke-width':6.5,'stroke-linecap':'round'}),el('path',{d:nd,fill:'none',stroke:'#f4f7f9','stroke-width':3.2,'stroke-linecap':'round'}),el('path',{d:'M38,-2 L46,1 L40,5Z',fill:'#1d252b'}),el('rect',{x:-3,y:-3.5,width:7,height:7,rx:1.5,fill:'#1d252b'}),h);
+ g.h=h;g.style.display='none';return g};
+
+/* ---------- données 3D ---------- */
+const bt=(a,b,d,o={})=>({k:'bite',a,b,d,dur:3.6,...o});
+const kn=(p,g,o={})=>({k:'knot',p,g,mode:'start',cut:1,lift:.16,dur:1.6,...o});
+const gp=g=>({k:'gap',g,dur:1});
+const ot=p=>({k:'out',p,dur:1});
+const sb=z=>bt([-.7,0,z],[.7,0,z],[0,-1,0]),skn=(z,g)=>kn([-.45,.05,z],g);
+const cb=z=>bt([-.7,0,z],[.7,0,z],[0,-1,0],{lift:.07});
+const d1=z=>bt([-.01,-.32,z],[-.01,-.09,z],[-1,0,0],{E:[0,.5,z]}),d2=z=>bt([.01,-.09,z],[.01,-.32,z],[1,0,0]),dkn=(z,g)=>kn([0,-.36,z],g,{lift:0});
+const ls=z=>bt([-.01,-.2,z],[-.01,-.2,z+.6],[-1,0,0]),rs=z=>bt([.01,-.2,z],[.01,-.2,z+.6],[1,0,0]);
+const m1=z=>bt([-.7,0,z],[.7,0,z],[0,-1,0]),m2=z=>bt([.7,0,z+.7],[-.7,0,z+.7],[0,-1,0],{lift:.02}),mkn=(z,g)=>kn([-.88,.05,z+.35],g);
+const S3={
+simple:{R:.8,g0:.5,steps:[
+{t:'Le porte-aiguille, parallèle à la plaie, présente l\'aiguille à 90° à environ 7 mm de la berge gauche. Le poignet tourne : l\'aiguille suit sa courbure, passe sous la plaie et ressort à droite, où on la ressaisit.',a:[sb(-1.6)]},
+{t:'Nœud instrumental posé sur le côté : les berges se rapprochent et s\'éversent légèrement.',a:[skn(-1.6,.34)]},
+{t:'Deuxième point, à la même distance des berges, espacé régulièrement.',a:[sb(0),skn(0,.17)]},
+{t:'Troisième point : la plaie est fermée, chaque point est indépendant.',a:[sb(1.6),skn(1.6,.03)]}]},
+continu:{R:.8,g0:.45,steps:[
+{t:'Premier point simple à une extrémité, noué ; on ne coupe que le brin court.',a:[cb(-2.2),kn([.45,.05,-2.2],.42,{cut:0})]},
+{t:'Le fil revient en diagonale au-dessus de la plaie ; chaque passage sous la peau reste perpendiculaire à la plaie.',a:[cb(-1.2),cb(-.2)]},
+{t:'On continue à intervalles réguliers, l\'aide gardant une tension douce et constante.',a:[cb(.8),cb(1.8)]},
+{t:'On tend le surjet pour rapprocher les berges, puis on noue le brin libre sur la dernière boucle.',a:[gp(.03),kn([.85,.05,1.8],.03,{mode:'end'})]}]},
+dermique:{R:.24,g0:.45,steps:[
+{t:'On écarte la berge gauche. L\'aiguille entre au fond de la plaie, à la jonction derme–hypoderme, remonte dans le derme et ressort juste sous l\'épiderme.',a:[d1(-1.4)]},
+{t:'Berge droite : entrer à la même hauteur, juste sous l\'épiderme, et redescendre en miroir vers la profondeur.',a:[d2(-1.4)]},
+{t:'Les deux brins sortent au fond de la plaie : le nœud est serré en profondeur et reste enfoui.',a:[dkn(-1.4,.3)]},
+{t:'Points suivants identiques : les berges se rapprochent sans aucun fil visible en surface.',a:[d1(0),d2(0),dkn(0,.16),d1(1.4),d2(1.4),dkn(1.4,.04)]}]},
+'sous-cuticulaire':{R:.35,g0:.4,steps:[
+{t:'Le fil sort par l\'extrémité de la plaie. Première bouchée horizontale dans le derme de la berge gauche, à profondeur constante.',a:[bt([-.01,-.2,-2.7],[-.01,-.2,-2.1],[-1,0,0],{E:[0,-.2,-3.7]})]},
+{t:'Berge droite : entrer exactement en face du point de sortie précédent, à la même profondeur.',a:[rs(-2.1)]},
+{t:'On alterne gauche–droite ; l\'aiguille reste dans le derme et ne traverse jamais la surface.',a:[ls(-1.5),rs(-.9),ls(-.3)]},
+{t:'On continue jusqu\'à l\'autre extrémité de la plaie.',a:[rs(.3),ls(.9),rs(1.5),ls(2.1)]},
+{t:'On tire doucement sur les deux extrémités : les berges se rapprochent comme une fermeture éclair.',a:[ot([0,-.2,3.7]),gp(.02)]}]},
+matelassier:{R:.8,g0:.5,steps:[
+{t:'Premier passage, comme un point simple : de la berge gauche (A) à la berge droite (B).',a:[m1(-1.6)]},
+{t:'On réentre du même côté, 7 mm plus loin (C), et on retraverse vers la gauche à la même profondeur (D).',a:[m2(-1.6)]},
+{t:'On noue A et D sur la berge gauche : le U répartit la tension et éverse les berges.',a:[mkn(-1.6,.2)]},
+{t:'Point suivant, en laissant un espace.',a:[m1(.5),m2(.5),mkn(.5,.03)]}]}};
+/* ---------- pages ---------- */
+const PROF={simple:[3,2,3,3,5],continu:[3,5,2,2,4],dermique:[4,2,5,3,3],'sous-cuticulaire':[5,3,2,2,2],matelassier:[2,4,5,5,3]};
+const esc=x=>x;
+const IC={u:'<circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="13" cy="13" r="4" fill="currentColor"/>',i:'<path d="M5,13 l5,5 l11,-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',p:'<path d="M13,3 L13,23" stroke="#8f2a2a" stroke-width="3"/><path d="M7,8 L19,8 M7,13 L19,13 M7,18 L19,18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',e:'<path d="M6,6 L20,20 M20,6 L6,20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'};
+const box=(h,a,c='',ic='u')=>`<div class="box ${c}"><h3><svg viewBox="0 0 26 26" aria-hidden="true">${IC[ic]}</svg>${h}</h3><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+document.getElementById('pages').innerHTML=SUT.map(s=>`<section class="pg" id="v-${s.id}" hidden>
+<div class="band"><div class="wrap"><h1>${s.name}</h1><p class="aka">Aussi appelé : ${s.aka}</p><p class="lead">${s.lead}</p></div></div>
+<div class="wrap">
+<div class="anim">
+<div><div class="v3"><span class="hint">Glisser pour tourner · molette ou pincement pour zoomer</span></div>
+<p class="leg"><i style="background:#e8eef2;border:1px solid #22292e"></i>Aiguille <i style="background:#6430d8"></i>Fil <i style="background:#d4876c"></i>Épiderme <i style="background:#f0bea1"></i>Derme <i style="background:#f2d68a"></i>Hypoderme</p>
+<div class="ctl"><button class="prev">Précédent</button><button class="play">Lecture</button><button class="next">Suivant</button><button class="reset">Recommencer</button><span class="cnt"></span></div>
+<div class="ctl c2"><label>Vitesse <select class="spd"><option value="0.5">× 0,5</option><option value="1" selected>× 1</option><option value="1.6">× 1,6</option></select></label><label>Peau transparente <input class="opa" type="range" min="0.2" max="1" step="0.05" value="0.6"></label><button class="cam">Recentrer la vue</button></div></div>
+<ol class="steps">${S3[s.id].steps.map((x,i)=>`<li><button data-i="${i}">${x.t}</button></li>`).join('')}</ol>
+</div>
+<div class="sumr"><div class="specs">${s.specs.map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}</div><div class="box prof"><h3>Profil du point</h3>${['Esthétique','Rapidité','Tenue sous tension','Éversion des berges','Facilité d\'apprentissage'].map((n,i)=>`<div class="m"><span>${n}</span><i aria-label="${PROF[s.id][i]} sur 5">${[1,2,3,4,5].map(v=>`<b class="${v<=PROF[s.id][i]?'f':''}"></b>`).join('')}</i></div>`).join('')}<p class="note" style="margin:8px 0 0">Appréciation relative, pour comparer les cinq points entre eux.</p></div></div>
+<div class="info">${box('Utilité',s.util,'','u')}${box('Indications',s.ind,'','i')}${box('Types de plaies',s.plaies,'','p')}${box('Erreurs à ne pas faire',s.err,'err','e')}</div>
+</div></section>`).join('');
+
+/* home cards */
+document.getElementById('cards').innerHTML=SUT.map(s=>`<a href="#${s.id}"><svg viewBox="0 0 400 260" data-c="${s.id}" aria-hidden="true"></svg><b>${s.name}</b><span>${s.short}</span></a>`).join('');
+document.querySelectorAll('[data-c]').forEach(svg=>{const s=SUT.find(x=>x.id===svg.dataset.c);topBg(svg);s.steps.forEach(x=>(x.top||[]).forEach(y=>svg.append(shape(y))))});
+
+/* curvatures */
+document.getElementById('curv').innerHTML=[['1/4','Ophtalmo, microchirurgie',.25],['3/8','Peau : la plus utilisée',.375],['1/2','Plans profonds, espaces étroits',.5],['5/8','Cavités profondes, périnée',.625]].map(([n,u,f])=>{
+ const a=Math.PI*f,r=34,cx=50,cy=46,x1=cx-r*Math.sin(a),y1=cy-r*Math.cos(a),x2=cx+r*Math.sin(a);
+ return `<div><svg viewBox="0 0 100 92" aria-hidden="true"><path d="M${x1.toFixed(1)},${y1.toFixed(1)} A${r},${r} 0 ${f>.5?1:0} 1 ${x2.toFixed(1)},${y1.toFixed(1)}" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="4" fill="currentColor"/></svg><b>${n}</b><span>${u}</span></div>`}).join('');
+
+/* instruments */
+const tip=k=>{let d=`<svg viewBox="0 0 220 56" aria-hidden="true"><path d="M6,12 L206,25 M6,44 L206,31" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+ if(k==='g')d+=`<path d="M200,24 l8,4 l-8,4 M190,24 l8,4 l-8,4" stroke="#7c57e0" stroke-width="3" fill="none"/>`;
+ if(k==='s')for(let x=150;x<204;x+=7)d+=`<path d="M${x},${21+(x-150)*.06} l0,4 M${x},${35-(x-150)*.06} l0,-4" stroke="#7c57e0" stroke-width="2"/>`;
+ if(k==='d')d+=`<path d="M120,26 L204,28 M120,30 L204,28" stroke="#7c57e0" stroke-width="2" stroke-dasharray="2 3"/>`;
+ if(k==='h')d=`<svg viewBox="0 0 220 56" aria-hidden="true"><circle cx="20" cy="14" r="11" stroke="currentColor" stroke-width="4" fill="none"/><circle cx="20" cy="42" r="11" stroke="currentColor" stroke-width="4" fill="none"/><path d="M31,16 L150,26 M31,40 L150,30" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M150,24 L206,27 L206,29 L150,32 Z" fill="currentColor"/><rect x="142" y="22" width="14" height="12" rx="3" fill="#7c57e0"/>`;
+ return d+'</svg>'};
+document.getElementById('inst').innerHTML=[
+['g','Adson à griffes (1×2)','Pince de référence pour la peau. Les griffes tiennent le tissu avec peu de pression : moins d\'écrasement qu\'une pince lisse.'],
+['s','Adson sans griffes','Mors striés. Paraît plus douce mais écrase davantage la peau ; utile pour manipuler l\'aiguille ou des tissus fins.'],
+['d','DeBakey','Atraumatique, mors à rangées fines longitudinales. Vaisseaux, intestin, tissus délicats ; peu adaptée à la peau épaisse.'],
+['g','Pince à griffes standard','Plus longue et plus robuste (dents de rat). Tissus épais, aponévroses ; trop traumatique au visage.'],
+['h','Porte-aiguille Mayo-Hegar','Le porte-aiguille standard, mors larges : fils 3-0 à 5-0 en peau générale.'],
+['h','Webster et Castroviejo','Webster : mors fins pour 5-0 et 6-0 au visage. Castroviejo : à ressort, tenu comme un crayon, pour la microchirurgie.']
+].map(([k,n,t])=>`<div class="box">${tip(k)}<h3>${n}</h3><p style="margin:0">${t}</p></div>`).join('');
+
+/* ---------- visuels de la page d'accueil ---------- */
+const HOLD=`<g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="40" cy="42" r="17"/><circle cx="40" cy="98" r="17"/><path d="M56,47 L228,66 M56,93 L228,74"/></g><rect x="222" y="61" width="16" height="18" rx="3" fill="currentColor"/><path d="M236,66 L308,69 L308,71 L236,74Z" fill="currentColor"/>`;
+const mk=(x,y,t,ty,an='middle')=>`<circle cx="${x}" cy="${y}" r="11" fill="#7c57e0" opacity=".55"/><text x="${x}" y="${ty}" text-anchor="${an}" font-size="14" font-weight="600" fill="currentColor">${t}</text>`;
+const GR={d:`<svg viewBox="0 0 320 150" role="img" aria-label="Prise digitale : pouce et annulaire dans les anneaux, index sur la tige">${HOLD}${mk(40,42,'Pouce',14)}${mk(40,98,'Annulaire',140)}<ellipse cx="170" cy="52" rx="34" ry="8" fill="#7c57e0" opacity=".55" transform="rotate(6 170 52)"/><text x="170" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">Index sur la tige</text><text x="96" y="140" font-size="14" fill="currentColor" opacity=".7">Médius sous l'anneau</text></svg>`,
+p:`<svg viewBox="0 0 320 150" role="img" aria-label="Prise palmaire : anneaux dans la paume, index sur la tige">${HOLD}<ellipse cx="50" cy="70" rx="46" ry="58" fill="#0d4f5c" opacity=".2"/><text x="50" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">Paume (thénar)</text><ellipse cx="170" cy="52" rx="34" ry="8" fill="#7c57e0" opacity=".55" transform="rotate(6 170 52)"/><text x="170" y="34" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">Index sur la tige</text></svg>`};
+document.querySelectorAll('.grip').forEach(d=>d.innerHTML=GR[d.dataset.g]);
+
+const PT=[['<polygon points="35,58 13,20 57,20" fill="currentColor"/>','Tranchante inversée','Arête sur la face externe (convexe) : elle ne coupe pas vers la berge, moins de déchirure. Standard pour la peau.'],
+['<polygon points="35,14 13,52 57,52" fill="currentColor"/>','Tranchante conventionnelle','Arête sur la face interne (concave), tournée vers la berge. Pénètre bien mais peut déchirer.'],
+['<circle cx="35" cy="37" r="19" fill="currentColor"/>','Ronde (conique)','Écarte les fibres sans les couper : sous-cutané, intestin, vaisseaux.'],
+['<path d="M6,28 L46,28 A10,10 0 0 1 46,48 L6,48Z" fill="currentColor"/>','Mousse','Pointe arrondie (vue de profil) pour les organes friables ; limite les piqûres.']];
+document.getElementById('pts').innerHTML=PT.map(([g,n,t])=>`<div><svg viewBox="0 0 70 70" aria-hidden="true">${g}</svg><p><b>${n}</b> : ${t}</p></div>`).join('')+'<p class="note" style="margin:0">Coupes transversales ; face concave de l\'aiguille (côté berge) en haut.</p>';
+
+document.getElementById('cal').innerHTML=[['2-0','0,30–0,34 mm',.32],['3-0','0,20–0,25 mm',.225],['4-0','0,15–0,20 mm',.175],['5-0','0,10–0,15 mm',.125],['6-0','0,07–0,10 mm',.085]].map(([n,r,d])=>`<div class="cal"><b>${n}</b><i style="height:${(d*60).toFixed(1)}px"></i><span>${r}</span></div>`).join('');
+
+const AB=[['Visage','6-0 (5-0)',3,5],['Cou','5-0',5,7],['Cuir chevelu','4-0 à 3-0 ou agrafes',7,10],['Membre supérieur','4-0',7,10],['Tronc, dos','4-0 à 3-0',10,14],['Membre inférieur','4-0 à 3-0',10,14],['Main, doigts','5-0 à 4-0',10,14],['Paume, plante, articulations','4-0 à 3-0',14,14]];
+document.getElementById('abl').innerHTML='<div class="abl">'+AB.map(([n,f,a,b])=>`<div class="n">${n}<small>${f}</small></div><div class="tr"><i style="left:${(a/16*100).toFixed(1)}%;width:${Math.max(0,(b-a)/16*100).toFixed(1)}%">${a===b?a:a+'–'+b} j</i></div>`).join('')+'<div class="ax"><span>0</span><span>4</span><span>8</span><span>12</span><span>16 jours</span></div></div>';
+
+const sk=(lt,rt,ls,rs,th,top,ex='')=>`<svg viewBox="0 0 200 116" aria-hidden="true">
+<path d="M0,${ls} L64,${ls} Q88,${ls} 97,${lt} L97,116 L0,116Z" fill="#f0c0a4"/><path d="M200,${rs} L136,${rs} Q112,${rs} 103,${rt} L103,116 L200,116Z" fill="#f0c0a4"/>
+<polygon points="97,${lt} 103,${rt} 103,116 97,116" fill="#7a2323"/>
+<path d="M0,${ls} L64,${ls} Q88,${ls} 97,${lt}" stroke="#d78d72" stroke-width="5" fill="none"/><path d="M200,${rs} L136,${rs} Q112,${rs} 103,${rt}" stroke="#d78d72" stroke-width="5" fill="none"/>
+${ex}<path d="${th}" fill="none" stroke="#5a2ac2" stroke-width="2.6"/><path d="${top}" fill="none" stroke="#5a2ac2" stroke-width="3"/></svg>`;
+const GOOD=sk(28,28,40,40,'M70,40 C66,104 92,108 100,108 C108,108 134,104 130,40','M70,40 Q100,20 130,40');
+const RU=[['Entrer à 90°, trajet en bouteille',GOOD,'Berges éversées',sk(54,54,40,40,'M78,40 C90,66 96,72 100,72 C104,72 110,66 122,40','M78,40 Q100,30 122,40'),'Oblique : berges inversées','Une prise plus large en profondeur qu\'en surface soulève les berges ; la cicatrice s\'aplanira en se rétractant.'],
+['Symétrie des deux berges',GOOD,'Même profondeur, même distance',sk(30,52,40,54,'M70,40 C66,104 92,108 100,108 C110,98 124,80 130,54','M70,40 Q100,30 130,54'),'Profondeurs inégales : marche','Une prise profonde d\'un côté et superficielle de l\'autre décale les berges en marche d\'escalier.'],
+['Rapprocher, pas étrangler',GOOD,'Berges jointives, rosées',sk(34,34,44,44,'M80,44 C76,98 94,102 100,102 C106,102 124,98 120,44','M80,44 Q100,40 120,44','<ellipse cx="86" cy="44" rx="13" ry="5" fill="#fbf1ea"/><ellipse cx="114" cy="44" rx="13" ry="5" fill="#fbf1ea"/>'),'Trop serré : berges blanchies','L\'œdème des 48 premières heures resserre encore le point : un nœud trop serré mène à l\'ischémie et aux marques.']];
+document.getElementById('rules').innerHTML=RU.map(([h,g,gc,b,bc,t])=>`<div class="box"><h3>${h}</h3><div class="pair"><figure>${g}<figcaption class="ok">Bien : ${gc}</figcaption></figure><figure>${b}<figcaption class="ko">À éviter : ${bc}</figcaption></figure></div><p style="margin:10px 0 0;font-size:16px">${t}</p></div>`).join('');
+
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.go).scrollIntoView({behavior:RM?'auto':'smooth'})}));
+
+/* ---------- nœud instrumental ---------- */
+{
+const kv=document.getElementById('kv'),kd=el('g');kv.append(kd);
+const A0={x:480,y:110,a:-35,op:0,c:0,g:0,k:0,hx:140,hy:120,tx:385,ty:232,kx:300,ky:255,cut:0};
+const KS=[
+{t:'Laisser un brin court de 2 à 3 cm. Placer le porte-aiguille entre les deux brins, au-dessus de la plaie.',x:300,y:175},
+{t:'Enrouler deux fois le brin long autour des mors : premier jet double (nœud du chirurgien).',c:2,a:-28},
+{t:'Ouvrir les mors et saisir l\'extrémité du brin court.',x:385,y:232,a:-35,pulse:1,g:1,gAt:.75},
+{t:'Tirer le brin court à travers les boucles en croisant les mains : le jet se pose à plat. Rapprocher sans blanchir.',x:205,y:268,hx:460,hy:125,c:0,k:1,tx:205,ty:268},
+{t:'Lâcher le brin court et revenir entre les deux brins.',g:0,gAt:0,x:300,y:175},
+{t:'Deuxième jet : un seul tour, enroulé dans l\'autre sens.',c:1,a:-45},
+{t:'Saisir le brin court, qui est maintenant de l\'autre côté.',x:205,y:268,a:-35,pulse:1,g:1,gAt:.75},
+{t:'Tirer en sens inverse en décroisant les mains : les deux jets forment un nœud carré.',x:395,y:240,hx:140,hy:120,c:0,k:2,tx:395,ty:240},
+{t:'Lâcher, revenir au centre et faire un tour : troisième jet simple, à nouveau en sens inverse.',g:0,gAt:0,x:300,y:175,c:1},
+{t:'Saisir le brin court.',x:395,y:240,pulse:1,g:1,gAt:.75},
+{t:'Tirer vers le côté opposé et poser le jet à plat. Avec le nylon, ajouter un ou deux jets.',x:205,y:268,hx:460,hy:125,c:0,k:3,tx:205,ty:268},
+{t:'Basculer le nœud sur le côté de l\'incision, puis couper en laissant des brins de 5 à 10 mm.',g:0,gAt:0,kx:262,ky:250,cut:1,x:480,y:110}];
+const S=[];KS.reduce((p,s)=>{const q={...p,pulse:0,gAt:undefined,...s};S.push(q);return q},A0);
+const lp=(a,b,t)=>a+(b-a)*t,f=p=>p[0].toFixed(1)+','+p[1].toFixed(1);
+const at=(i,t)=>{const P=i?S[i-1]:A0,Q=S[i],e=t<.5?2*t*t:1-((-2*t+2)**2)/2,o={};
+ for(const k in A0)o[k]=lp(P[k],Q[k],e);
+ o.g=t>=(Q.gAt??1)?Q.g:P.g;
+ o.op=Math.max(0,o.op)+(Q.pulse?Math.sin(Math.PI*Math.min(1,t/.75))*.9:0);return o};
+const W=(o,lx,ly)=>{const r=o.a*Math.PI/180,c=Math.cos(r),s=Math.sin(r);return[o.x+lx*c-ly*s,o.y+lx*s+ly*c]};
+const TS='fill:none;stroke:#5a2ac2;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round';
+const draw=o=>{
+ const K=[o.kx,o.ky],kk=Math.min(1,o.k),H=[o.hx,o.hy],T=o.g?[o.x,o.y]:[o.tx,o.ty];
+ const lb=[lp(258,K[0],kk),lp(255,K[1],kk)],tb=[lp(342,K[0],kk),lp(255,K[1],kk)];
+ let long,tail;const nc=Math.round(o.c);
+ if(o.cut>.5){const sh=(b,e)=>{const dx=e[0]-b[0],dy=e[1]-b[1],m=Math.hypot(dx,dy)||1;return`M${f(b)} L${f([b[0]+dx/m*20,b[1]+dy/m*20])}`};long=sh(K,H);tail=sh(K,T)}
+ else{long=`M${f(lb)}`;let last=lb;
+  for(let j=0;j<nc;j++){const bt=W(o,12+j*13,14),tp=W(o,12+j*13,-14);
+   long+=` Q${f([(last[0]+bt[0])/2,(last[1]+bt[1])/2+(j?0:16)])} ${f(bt)} A6,14 ${o.a.toFixed(1)} 0 0 ${f(tp)}`;last=tp}
+  long+=` Q${f([(last[0]+H[0])/2,(last[1]+H[1])/2+30])} ${f(H)}`;
+  tail=`M${f(tb)} Q${f([(tb[0]+T[0])/2,(tb[1]+T[1])/2+14])} ${f(T)}`}
+ let kn='';const nk=Math.ceil(o.k-.001);
+ for(let j=0;j<nk;j++){const sc=Math.min(1,o.k-j);kn+=`<ellipse cx="${(K[0]+(j-1)*6).toFixed(1)}" cy="${K[1].toFixed(1)}" rx="${(7*sc).toFixed(1)}" ry="${(4.5*sc).toFixed(1)}" fill="#3d1a8f"/>`}
+ const jaw=s=>`<g transform="rotate(${(s*o.op*13).toFixed(1)} 46 0)"><path d="M0,${s} L46,${7*s} L46,0 Z" fill="#c3ced4" stroke="#4b5860" stroke-width="1.5"/></g>`;
+ const hold=`<g transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)}) rotate(${o.a.toFixed(1)})">
+<path d="M58,-5 L212,-20 M58,5 L212,20" stroke="#4b5860" stroke-width="8" stroke-linecap="round"/>
+<path d="M58,-5 L212,-20 M58,5 L212,20" stroke="#c3ced4" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M150,-11 l6,8 M162,-12 l6,8 M150,11 l6,-8 M162,12 l6,-8" stroke="#4b5860" stroke-width="2"/>
+<circle cx="228" cy="-26" r="15" fill="none" stroke="#4b5860" stroke-width="7"/><circle cx="228" cy="26" r="15" fill="none" stroke="#4b5860" stroke-width="7"/>
+<circle cx="228" cy="-26" r="15" fill="none" stroke="#c3ced4" stroke-width="3.5"/><circle cx="228" cy="26" r="15" fill="none" stroke="#c3ced4" stroke-width="3.5"/>
+${jaw(-1)}${jaw(1)}<rect x="42" y="-8" width="18" height="16" rx="3" fill="#9aa8b0" stroke="#4b5860" stroke-width="1.5"/></g>`;
+ const hand=o.cut>.5?'':`<circle cx="${H[0].toFixed(1)}" cy="${H[1].toFixed(1)}" r="9" fill="#0d4f5c"/><text x="${H[0].toFixed(1)}" y="${(H[1]-16).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="600" fill="#0d4f5c" font-family="Source Sans 3,sans-serif">Main non dominante</text>`;
+ kd.innerHTML=`${hold}<path d="${long}" style="${TS}"/><path d="${tail}" style="${TS}"/>${kn}${hand}`};
+
+const kr=document.getElementById('kctl');
+document.getElementById('ksteps').innerHTML=KS.map((s,i)=>`<li><button data-i="${i}">${s.t}</button></li>`).join('');
+const kb=[...document.querySelectorAll('#ksteps button')],kplay=kr.querySelector('.play'),kcnt=kr.querySelector('.cnt'),last=S.length-1;
+let ki=0,kg=0,kp=false,kt;
+const mark=()=>{kb.forEach((b,j)=>{b.classList.toggle('on',j===ki);b.classList.toggle('done',j<ki)});kcnt.textContent=`Étape ${ki+1} sur ${last+1}`};
+const kfin=()=>{if(!kp)return;if(ki<last)kt=setTimeout(()=>kgo(ki+1),700);else{kp=false;kplay.textContent='Lecture'}};
+const kgo=i=>{clearTimeout(kt);ki=Math.max(0,Math.min(last,i));const g0=++kg;mark();
+ if(RM){draw(at(ki,1));kfin();return}
+ const t0=performance.now(),dur=1700;
+ const tick=now=>{if(g0!==kg)return;const t=Math.min(1,(now-t0)/dur);draw(at(ki,t));if(t<1)requestAnimationFrame(tick);else kfin()};
+ requestAnimationFrame(tick)};
+const kstop=()=>{kp=false;kplay.textContent='Lecture';clearTimeout(kt)};
+kb.forEach(b=>b.addEventListener('click',()=>{kstop();kgo(+b.dataset.i)}));
+kr.querySelector('.prev').addEventListener('click',()=>{kstop();kgo(ki-1)});
+kr.querySelector('.next').addEventListener('click',()=>{kstop();kgo(ki+1)});
+kr.querySelector('.reset').addEventListener('click',()=>{kstop();kgo(0)});
+kplay.addEventListener('click',()=>{if(kp){kstop();return}kp=true;kplay.textContent='Pause';kgo(ki>=last?0:ki+1)});
+draw(at(0,1));mark();
+}
+
+/* ---------- moteur 3D ---------- */
+const E3=(()=>{
+ if(!window.THREE||!THREE.OrbitControls)return null;
+ const T3=THREE,V=a=>new T3.Vector3(a[0],a[1],a[2]),Z=new T3.Vector3(0,0,1),SPAN=2.9;
+ const ease=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2;
+ const renderer=new T3.WebGLRenderer({antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));
+ const scene=new T3.Scene(),cam=new T3.PerspectiveCamera(30,1.6,.1,100);
+ const ctrls=new T3.OrbitControls(cam,renderer.domElement);ctrls.enableDamping=true;ctrls.minDistance=3;ctrls.maxDistance=18;
+ const home=()=>{cam.position.set(6.2,6.3,10.2);ctrls.target.set(0,-.5,.2);ctrls.update()};home();
+ scene.add(new T3.HemisphereLight(0xffffff,0x9a7a6a,.9));
+ const dl=new T3.DirectionalLight(0xffffff,.75);dl.position.set(3,8,6);scene.add(dl);
+ const LAY=[[0,-.05,0xc76f55],[-.05,-.35,0xeeac8a],[-.35,-1.2,0xf0cc66]];
+ const mats=LAY.map(l=>new T3.MeshStandardMaterial({color:l[2],transparent:true,opacity:.6,roughness:.9,depthWrite:false}));
+ const half=s=>{const g=new T3.Group();LAY.forEach(([y0,y1],i)=>{const m=new T3.Mesh(new T3.BoxGeometry(3,y0-y1,6),mats[i]);m.position.set(s*1.5,(y0+y1)/2,0);m.renderOrder=2;g.add(m)});
+  const e=new T3.LineSegments(new T3.EdgesGeometry(new T3.BoxGeometry(3,1.2,6)),new T3.LineBasicMaterial({color:0x9a6650,transparent:true,opacity:.45}));e.position.set(s*1.5,-.6,0);g.add(e);scene.add(g);return g};
+ const HL=half(-1),HR=half(1);
+ /* aiguille + porte-aiguille */
+ const steel=new T3.MeshStandardMaterial({color:0xf1f5f8,metalness:.6,roughness:.25,emissive:0x2a3036});
+ const dark=new T3.MeshStandardMaterial({color:0x22292e,roughness:.5});
+ const hm=new T3.MeshStandardMaterial({color:0x8e9ba3,metalness:.7,roughness:.35});
+ const nroot=new T3.Group();scene.add(nroot);
+ const hold=new T3.Group();nroot.add(hold);
+ const bx=(w,h,d,x,y,z)=>{const m=new T3.Mesh(new T3.BoxGeometry(w,h,d),hm);m.position.set(x,y,z);hold.add(m)};
+ const cyl=(p,q,r,g=hold,mt=hm)=>{const a=V(p),b=V(q),m=new T3.Mesh(new T3.CylinderGeometry(r,r,a.distanceTo(b),10),mt);m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new T3.Vector3(0,1,0),b.clone().sub(a).normalize());g.add(m);return m};
+ bx(.07,.05,.55,0,0,.2);bx(.2,.11,.17,0,0,.56);
+ cyl([.05,0,.64],[.19,0,2.3],.035);cyl([-.05,0,.64],[-.19,0,2.3],.035);
+ [-1,1].forEach(s=>{const t=new T3.Mesh(new T3.TorusGeometry(.17,.04,8,24),hm);t.position.set(s*.27,0,2.47);t.rotation.x=Math.PI/2;hold.add(t)});
+ let R=.8,nparts=[];
+ const setR=r=>{R=r;nparts.forEach(m=>{nroot.remove(m);m.geometry.dispose()});nparts=[];
+  const pts=[];for(let i=0;i<=40;i++){const p=-SPAN+SPAN*i/40;pts.push(new T3.Vector3(R*Math.cos(p),R*Math.sin(p),0))}
+  const rad=Math.max(.02,R*.035),m=new T3.Mesh(new T3.TubeGeometry(new T3.CatmullRomCurve3(pts),60,rad,8),steel);
+  const tip=new T3.Mesh(new T3.ConeGeometry(rad*1.3,rad*5,10),dark);tip.position.set(R,rad*2.2,0);
+  const sw=cyl([R*Math.cos(-SPAN),R*Math.sin(-SPAN),0],[R*Math.cos(-SPAN+.12),R*Math.sin(-SPAN+.12),0],rad*1.35,nroot,dark);
+  const mx=new T3.Mesh(m.geometry,new T3.MeshBasicMaterial({color:0xdfe7ec,transparent:true,opacity:.6,depthTest:false,depthWrite:false}));mx.renderOrder=6;
+  nparts=[m,tip,sw,mx];nroot.add(m,tip,mx)};
+ /* fil */
+ const tmat=new T3.MeshStandardMaterial({color:0x6430d8,roughness:.45}),kmat=new T3.MeshStandardMaterial({color:0x3a148f,roughness:.45});
+ const xmat=new T3.MeshBasicMaterial({color:0x7d4ff2,transparent:true,opacity:.55,depthTest:false,depthWrite:false}),xk=new T3.MeshBasicMaterial({color:0x4a1fb0,transparent:true,opacity:.6,depthTest:false,depthWrite:false});
+ const pool=[],kpool=[];let used=0,kused=0;
+ const tube=(pts,r=.026)=>{const q=[];pts.forEach(p=>{if(!q.length||q[q.length-1].distanceToSquared(p)>4e-5)q.push(p)});if(q.length<2)return;
+  let m=pool[used];if(!m){m=new T3.Mesh(new T3.BufferGeometry(),tmat);m.userData.x=new T3.Mesh(m.geometry,xmat);m.userData.x.renderOrder=5;scene.add(m,m.userData.x);pool.push(m)}used++;
+  m.geometry.dispose();m.geometry=new T3.TubeGeometry(new T3.CatmullRomCurve3(q,false,'centripetal'),Math.min(500,q.length*5),r,7);m.userData.x.geometry=m.geometry;m.visible=m.userData.x.visible=true};
+ const knot=(p,s)=>{let m=kpool[kused];if(!m){m=new T3.Mesh(new T3.SphereGeometry(.075,14,10),kmat);m.add(new T3.Mesh(m.geometry,xk));m.children[0].renderOrder=5;scene.add(m);kpool.push(m)}kused++;m.position.copy(p);m.scale.set(1.3*s+.001,.9*s+.001,s+.001);m.visible=true};
+ /* géométrie */
+ const W=(p,G)=>{const x=p[0];return new T3.Vector3(x+(x>1e-6?G/2:x<-1e-6?-G/2:0),p[1],p[2])};
+ const Cl=(v,G)=>{const x=v.x,a=Math.abs(x);return[a<=G/2+1e-6?0:x-Math.sign(x)*G/2,v.y,v.z]};
+ const PREF=new T3.Vector3(.2,.9,.45).normalize();
+ const geo=(A,G)=>{const a=W(A.a,G),b=W(A.b,G),ch=b.clone().sub(a),c=ch.length(),mid=a.clone().add(b).multiplyScalar(.5);
+  const d=V(A.d);d.sub(ch.clone().multiplyScalar(d.dot(ch)/(c*c))).normalize();
+  const h=Math.sqrt(Math.max(0,R*R-c*c/4)),C=mid.clone().addScaledVector(d,-h),u=a.clone().sub(C).normalize();
+  let n=ch.clone().cross(d).normalize(),w=n.clone().cross(u);if(w.dot(d)<0){n.negate();w.negate()}
+  const qb=new T3.Quaternion().setFromRotationMatrix(new T3.Matrix4().makeBasis(u,w,n));
+  return{a,b,C,u,w,qb,hs:n.dot(PREF)>=0?1:-1,al:2*Math.asin(Math.min(1,c/(2*R))),pt:t=>C.clone().addScaledVector(u,R*Math.cos(t)).addScaledVector(w,R*Math.sin(t))}};
+ const pose=(g,t)=>({P:g.C.clone(),Q:g.qb.clone().multiply(new T3.Quaternion().setFromAxisAngle(Z,t))});
+ const swage=ps=>new T3.Vector3(R*Math.cos(-SPAN),R*Math.sin(-SPAN),0).applyQuaternion(ps.Q).add(ps.P);
+ const arc=(g,t0,t1)=>{const o=[],n=Math.max(1,Math.ceil(Math.abs(t1-t0)/.1));for(let i=0;i<=n;i++)o.push(g.pt(t0+(t1-t0)*i/n));return o};
+ const lift=(p,q,h)=>{const o=[];for(let i=1;i<8;i++){const t=i/8;o.push([p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t+h*Math.sin(Math.PI*t),p[2]+(q[2]-p[2])*t])}return o};
+ const F={
+  bite(st,t,A){const G=st.gap,g=geo(A,G);let s=st.cur;if(!s){s={pts:[]};st.strands.push(s);st.cur=s}
+   const tr=.14,pe=.6;let th,ps,grip='b';
+   if(t<tr){const to=pose(g,0),e=ease(t/tr),from=(st.nv&&st.pose)?st.pose:{P:to.P.clone().add(new T3.Vector3(0,1.8,.4)),Q:to.Q.clone()};
+    ps={P:from.P.clone().lerp(to.P,e),Q:from.Q.clone().slerp(to.Q,e)};th=-9}
+   else if(t<pe){th=ease((t-tr)/(pe-tr))*(g.al+.42);ps=pose(g,th)}
+   else{th=g.al+.42+ease((t-pe)/(1-pe))*(SPAN-.42+.35);ps=pose(g,th);grip='f'}
+   st.pose=ps;st.grip=grip;st.hs=g.hs;st.nv=true;
+   const sw=swage(ps),ts=th-SPAN,live=[];
+   const lastW=s.pts.length?W(s.pts[s.pts.length-1],G):null;
+   const pre=()=>{const o=[];if(!s.pts.length)o.push(A.E?W(A.E,G):g.a.clone().addScaledVector(g.a.clone().sub(g.C).normalize(),.45));
+    else if(A.lift)o.push(lastW.clone().lerp(g.a,.5).add(new T3.Vector3(0,A.lift,0)));o.push(g.a.clone());return o};
+   if(ts<=0){if(!s.pts.length){const tb=new T3.Vector3(Math.sin(-SPAN),-Math.cos(-SPAN),0).applyQuaternion(ps.Q);live.push(sw.clone().addScaledVector(tb,.9).add(new T3.Vector3(0,-.25,0)),sw.clone().addScaledVector(tb,.4))}live.push(sw)}
+   else{live.push(...pre(),...arc(g,0,Math.min(ts,g.al)));if(ts>g.al)live.push(...arc(g,g.al,ts))}
+   if(t>=1){s.pts.push(...pre().map(v=>Cl(v,G)),...arc(g,0,g.al).map(v=>Cl(v,G)));st.live=null}else st.live=live},
+  knot(st,t,A){const s=st.cur,G0=st.gap;st.gap=G0+(A.g-G0)*ease(t);st.nv=false;st.live=null;if(!s)return;
+   const k=A.p;
+   if(A.mode==='start'){const f=s.pts[1],l=s.pts[s.pts.length-1];s.pts=[k,...lift(k,f,A.lift*.3),...s.pts.slice(1),...lift(l,k,A.lift),k]}else s.pts.push(k);
+   const e=ease(Math.min(1,t*1.6));st.knots.push({p:k,s:e});
+   if(t>.5&&A.cut){const L=A.lift?.28:.16;st.strands.push({pts:[k,[k[0]+L*.8,k[1]+.05,k[2]+L*.6]]},{pts:[k,[k[0]-L*.5,k[1]+.05,k[2]+L*.9]]})}
+   if(A.cut)st.cur=null},
+  gap(st,t,A){const G0=st.gap;st.gap=G0+(A.g-G0)*ease(t)},
+  out(st,t,A){const s=st.cur;st.nv=false;st.live=null;if(s){s.pts.push(A.p);st.cur=null}}};
+ /* état et rendu */
+ let D=null,TL=[],SS=[],SE=[],T=0,Tend=0,anim=false,playing=false,spd=1,idx=0,raf=0,lt=0,ui=null,timer=0;
+ const replay=T=>{const st={gap:D.g0,strands:[],cur:null,pose:null,nv:false,live:null,knots:[],grip:'b',hs:1};
+  for(const A of TL){if(T<=A.t0)break;F[A.k](st,Math.min(1,(T-A.t0)/A.dur),A)}return st};
+ const draw=st=>{HL.position.x=-st.gap/2;HR.position.x=st.gap/2;used=0;kused=0;
+  st.strands.forEach(s=>{const p=s.pts.map(q=>W(q,st.gap));if(s===st.cur){if(st.live)p.push(...st.live);else if(st.nv)p.push(swage(st.pose))}tube(p)});
+  st.knots.forEach(k=>knot(W(k.p,st.gap),k.s));
+  for(let i=used;i<pool.length;i++)pool[i].visible=pool[i].userData.x.visible=false;for(let i=kused;i<kpool.length;i++)kpool[i].visible=false;
+  nroot.visible=st.nv;if(st.nv){nroot.position.copy(st.pose.P);nroot.quaternion.copy(st.pose.Q);const ph=st.grip==='f'?-.12*SPAN:-.9*SPAN;hold.position.set(R*Math.cos(ph),R*Math.sin(ph),0);hold.scale.set(1,1,st.hs)}};
+ const fit=()=>{const el=renderer.domElement.parentElement;if(!el)return;const w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;renderer.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()};
+ const ro=new ResizeObserver(fit);
+ const mark=()=>{ui.btns.forEach((b,j)=>{b.classList.toggle('on',j===idx);b.classList.toggle('done',j<idx)});ui.cnt.textContent=`Étape ${idx+1} sur ${SS.length}`};
+ const loop=now=>{if(!D){raf=0;return}const dt=Math.min(.05,(now-(lt||now))/1000);lt=now;
+  if(anim){T=Math.min(Tend,T+dt*spd);if(T>=Tend){anim=false;if(playing){if(idx<SS.length-1)timer=setTimeout(()=>go(idx+1),700);else{playing=false;ui.play.textContent='Lecture'}}}}
+  ctrls.update();draw(replay(T));renderer.render(scene,cam);raf=requestAnimationFrame(loop)};
+ const go=i=>{clearTimeout(timer);idx=Math.max(0,Math.min(SS.length-1,i));T=SS[idx];Tend=SE[idx];anim=true;if(RM){T=Tend;anim=false}mark()};
+ const stop=()=>{playing=false;clearTimeout(timer);if(ui)ui.play.textContent='Lecture'};
+ const show=(s,root)=>{D=S3[s.id];setR(D.R);TL=[];SS=[];SE=[];let t=0;
+  D.steps.forEach(st=>{SS.push(t);st.a.forEach(A=>{A.t0=t;t+=A.dur;TL.push(A)});SE.push(t)});
+  const box=root.querySelector('.v3');box.prepend(renderer.domElement);ro.disconnect();ro.observe(box);fit();
+  if(!root.dataset.b){root.dataset.b=1;const q=c=>root.querySelector(c);
+   root.querySelectorAll('.steps button').forEach(b=>b.addEventListener('click',()=>{stop();go(+b.dataset.i)}));
+   q('.prev').addEventListener('click',()=>{stop();go(idx-1)});q('.next').addEventListener('click',()=>{stop();go(idx+1)});
+   q('.reset').addEventListener('click',()=>{stop();go(0)});q('.cam').addEventListener('click',home);
+   q('.play').addEventListener('click',()=>{if(playing){stop();return}playing=true;q('.play').textContent='Pause';go(idx>=SS.length-1&&!anim?0:anim?idx:idx+1)});
+   q('.spd').addEventListener('change',e=>{spd=+e.target.value});
+   q('.opa').addEventListener('input',e=>{mats.forEach(m=>m.opacity=+e.target.value)})}
+  ui={btns:[...root.querySelectorAll('.steps button')],cnt:root.querySelector('.cnt'),play:root.querySelector('.play')};
+  spd=+root.querySelector('.spd').value;mats.forEach(m=>m.opacity=+root.querySelector('.opa').value);
+  stop();home();go(0);lt=0;if(!raf)raf=requestAnimationFrame(loop)};
+ return{show,halt:()=>{stop();D=null},next:()=>{stop();go(idx+1)},prev:()=>{stop();go(idx-1)}};
+})();
+
+let active=false;
+const ids=['accueil',...SUT.map(s=>s.id)];
+const show=()=>{let h=location.hash.slice(1);if(!ids.includes(h))h='accueil';
+ document.querySelectorAll('.pg').forEach(p=>p.hidden=p.id!=='v-'+h);
+ document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+h?'page':'false'));
+ active=false;if(E3)E3.halt();
+ const s=SUT.find(x=>x.id===h);
+ if(s){const root=document.querySelector(`#v-${h} .anim`);if(E3){E3.show(s,root);active=true}else root.querySelector('.v3').innerHTML='<p class="fail">Le visualiseur 3D n\'a pas pu se charger. Vérifiez la connexion puis rechargez la page.</p>'}
+ scrollTo(0,0)};
+addEventListener('hashchange',show);
+addEventListener('keydown',e=>{if(!active||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowRight')E3.next();if(e.key==='ArrowLeft')E3.prev()});
+show();
+}
+</script>
+</body>
+</html>
